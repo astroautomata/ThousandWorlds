@@ -73,6 +73,11 @@ The released configurations are Multi-partial (Matérn-5/2, 115 steps,
 β = 0.10, latent nugget = 0.03), and Single-complete (Matérn-3/2, 30 steps,
 β = 0.03, latent nugget = 0.03).
 
+**Training length.** Results are sensitive to the number of training steps.
+Use the released step counts above, or choose the count by cross-validation.
+Do not rely on the constructor default. If you reuse this method, fix the
+latent GP amplitude (`sigma_f`) instead of learning it.
+
 ## Conv-Decoder
 
 `conv_decoder` maps the planet and GCM inputs to the latitude--longitude
