@@ -24,6 +24,8 @@ class GPLFR:
         *,
         latent_dim: int = 150,
         kernel: str = "matern52",
+        # Results are sensitive to this value. Use a released step count or
+        # cross-validate.
         num_training_steps: int = 2000,
         lr_Z: float = 0.1,
         lr_global: float = 0.3,
