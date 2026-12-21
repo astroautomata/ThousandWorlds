@@ -85,7 +85,6 @@ fields with a learned upsampling convolutional decoder. See `conv_decoder.py`.
 
 ## SFNO
 
-`sfno` applies spherical Fourier neural operator blocks on the native  
-Legendre--Gauss grid, with a learned latitude--longitude embedding. See  
+`sfno` applies spherical Fourier neural operator blocks on the native
+Legendre--Gauss grid, with a learned latitude--longitude embedding. See
 `sfno.py`.
-
